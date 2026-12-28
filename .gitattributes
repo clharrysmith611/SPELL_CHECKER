@@ -1,0 +1,17 @@
+# Normalize line endings for text files
+* text=auto
+
+# Visual Studio project files keep Windows line endings
+*.sln      text eol=crlf
+*.vcxproj  text eol=crlf
+*.filters  text eol=crlf
+
+# The resource script is UTF-16; store it unchanged
+*.rc       binary
+
+# Binary assets
+*.ico      binary
+*.png      binary
+
+# Make GitHub report the language as C++ rather than C
+*.h        linguist-language=C++
